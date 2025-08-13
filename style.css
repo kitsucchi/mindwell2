@@ -1,0 +1,52 @@
+/* --- Base Styles --- */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* --- Layout Visibility --- */
+.main-content { 
+    display: none; 
+}
+.main-content.active { 
+    display: block; 
+}
+.app-content { 
+    display: none; 
+}
+.app-content.active { 
+    display: block; 
+}
+
+/* --- Custom Animations for Sheets and Dialogs --- */
+
+/* Slide In/Out from Right (for Sheets) */
+@keyframes slideInFromRight {
+    from { transform: translateX(100%); }
+    to { transform: translateX(0); }
+}
+@keyframes slideOutToRight {
+    from { transform: translateX(0); }
+    to { transform: translateX(100%); }
+}
+.animate-slide-in { 
+    animation: slideInFromRight 0.3s ease-out forwards; 
+}
+.animate-slide-out { 
+    animation: slideOutToRight 0.3s ease-out forwards; 
+}
+
+/* Fade In/Out (for Modals) */
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+@keyframes fadeOut {
+    from { opacity: 1; transform: scale(1); }
+    to { opacity: 0; transform: scale(0.95); }
+}
+.animate-fade-in { 
+    animation: fadeIn 0.2s ease-out forwards; 
+}
+.animate-fade-out { 
+    animation: fadeOut 0.2s ease-out forwards; 
+}
